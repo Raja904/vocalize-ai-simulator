@@ -1,0 +1,6 @@
+Lead ID,Name,Phone,Source,Class,Lead Priority,Call Attempted,Call Connected,Interest Level,Call Outcome,Objection,Next Action,Assigned To,Registration Status,Notes
+L001,Aarav,98XXXXXXXX,Offline,12th,High,Yes,Yes,Hot,Interested,None,Send link,AI Agent,Link shared,Wants evening batch info
+L002,Sara,97XXXXXXXX,NAT Payment not done,11th,High,Yes,Yes,Warm,Callback,Need parental approval,Callback tomorrow,AI Agent,Not started,Asked to speak after school
+L003,Imran,96XXXXXXXX,College Dost,12th,Medium,Yes,No,-,No answer,-,Retry later,AI Agent,Not started,No pickup on first attempt
+L004,Priya,95XXXXXXXX,Offline,12th,High,Yes,Yes,Hot,Interested,Fee concern,Send link,AI Agent,Link shared,Wants scholarship details
+L005,Rahul,94XXXXXXXX,Other,11th,Low,Yes,Yes,Cold,Not interested,Not now,Close,AI Agent,Closed,Not ready this year

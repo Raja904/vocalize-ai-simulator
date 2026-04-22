@@ -1,0 +1,6 @@
+pandas
+tabulate
+python-dotenv
+mistralai
+streamlit
+pyttsx3
